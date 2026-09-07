@@ -2,7 +2,7 @@
 
 This is the official documentation hub for the **ARMSX** family of FOSS emulators, built specifically for ARM CPU architectures.
 
-This space houses all official setup guides, OS-specific requirements, and hardware recommendations maintained by the ARMSX core team.
+This wiki houses all official setup guides, how-tos, and hardware recommendations maintained by the ARMSX team.
 
 ---
 
@@ -10,7 +10,7 @@ This space houses all official setup guides, OS-specific requirements, and hardw
 Select a console generation to view system-specific configurations, compatibility lists, and optimization guides.
 * **[[ARMSX1 (PlayStation 1)]]** - Low-overhead emulation for classic PS1 titles.
 * **[[ARMSX2 (PlayStation 2)]]** - High-performance PS2 emulation utilizing modern ARM extensions.
-* **[[ARMSX3 (PlayStation 3)]]** - Bleeding-edge PS3 emulation optimized for high-end ARM SoCs.
+* **[[ARMSX3 (PlayStation 3)]]** - A Proof of Concept, Bleeding-edge, PS3 emulator optimized for high-end ARM SoCs.
 
 ---
 
