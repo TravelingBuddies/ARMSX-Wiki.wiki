@@ -16,11 +16,11 @@ Select a console generation to view system-specific configurations, compatibilit
 
 ## OS Setup & Compatibility Guides
 ARMSX natively supports every major operating system running on ARM SoCs (System-on-Chips). Choose an OS to view installation steps and system tweaks:
-* **[[Android Setup]]** - Our flagship and native environment (Mobile, Tablets, Handhelds).
-* **[[Windows on ARM Setup]]** - Deployment for modern Snapdragon and ARM-based laptops.
-* **[[Linux ARM Setup]]** - Configuration for single-board computers (SBCs) and Linux distributions.
+* **[[Android Setup]]** - Setup instructions for Android (Mobile, Tablets, Handhelds).
+* **[[Windows on ARM Setup]]** - Setup instructions for modern Snapdragon and ARM-based laptops.
+* **[[Linux ARM Setup]]** - Setup instructions for single-board computers (SBCs) and Linux distributions.
 * **[[macOS Apple Silicon Setup]]** - Setup instructions for Apple M-Series devices.
-* **[[iOS Apple Silicon Setup]]** 
+* **[[iOS Apple Silicon Setup]]** - Setup instructions for Apple iOS devices.
 
 ---
 
